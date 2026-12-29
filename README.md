@@ -42,6 +42,7 @@ Projetos de demonstração, com dados fictícios, que mostram o tipo de trabalho
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [Visualizador 3D para arquitetura](https://github.com/MateusMontan/visualizador-3d) | Projeto de arquitetura em 3D no navegador, com passeio, troca de materiais e luz do sol por horário | JavaScript, Three.js, Cloudflare Workers, R2 |
 | [Agenda (Laravel + Vue)](https://github.com/MateusMontan/agenda-laravel-vue) | Sistema de agendamento que impede conflitos de horário, com painel de indicadores e 58 testes | Laravel 12, Vue 3, TypeScript, Inertia, MySQL, Docker |
 | [Painel de vendas em Python](https://github.com/MateusMontan/dashboard-vendas-python) · [ver painel](https://mateusmontan.github.io/dashboard-vendas-python/) | Lê uma planilha Excel, corrige os dados e gera um dashboard interativo e um resumo com curva ABC | Python, pandas, Plotly, openpyxl |
 | [Formulário → Sheets → WhatsApp](https://github.com/MateusMontan/formulario-planilha-whatsapp) · [ver demo](https://mateusmontan.github.io/formulario-planilha-whatsapp/public/) | Grava os contatos de um site no Google Sheets e confirma pelo WhatsApp (API oficial) | TypeScript, Cloudflare Workers |
